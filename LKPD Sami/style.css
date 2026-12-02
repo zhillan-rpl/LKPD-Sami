@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #071426, #123e70);
+  color: white;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  padding: 25px;
+  background: #0d2038;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #0005;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  color: #45e5ff;
+}
+
+.identitas {
+  background: #183654;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #45617e;
+  background: #071426;
+  color: white;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 10px;
+  background: #45e5ff;
+  color: #071426;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.struk {
+  background: white;
+  color: #142b45;
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 12px;
+}
+
+.struk table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.struk td {
+  padding: 8px 0;
+  border-bottom: 1px dashed #ccc;
+}
+
+.struk td:last-child {
+  text-align: right;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  color: #9bb5d2;
+  margin-top: 20px;
+  font-size: 12px;
+}

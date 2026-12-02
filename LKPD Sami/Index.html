@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMART VOUCHER - Sami Yusuf</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="logo">SV</div>
+      <p class="eyebrow">MINI ISP SEKOLAH</p>
+      <h1>SMART VOUCHER</h1>
+      <p class="subtitle">Sistem Kasir Voucher Internet</p>
+    </header>
+
+    <section class="identity">
+      <span>Nama: <b>Sami Yusuf</b></span>
+      <span>Kelas: <b>X PPLG 1</b></span>
+    </section>
+
+    <form id="voucherForm">
+      <h2>Data Transaksi</h2>
+      <label>Nama pelanggan
+        <input id="nama" type="text" placeholder="Masukkan nama pelanggan" required>
+      </label>
+      <label>Kelas pelanggan
+        <input id="kelas" type="text" placeholder="Contoh: X PPLG 1" required>
+      </label>
+      <label>Kode transaksi
+        <input id="kode" type="text" placeholder="Contoh: SV-001" required>
+      </label>
+      <label>Jenis voucher
+        <select id="voucher" required>
+          <option value="2000">Voucher 1 Jam — Rp2.000</option>
+          <option value="5000">Voucher 3 Jam — Rp5.000</option>
+          <option value="10000" selected>Voucher 1 Hari — Rp10.000</option>
+          <option value="25000">Voucher 7 Hari — Rp25.000</option>
+          <option value="75000">Voucher 30 Hari — Rp75.000</option>
+        </select>
+      </label>
+      <label>Jumlah voucher
+        <input id="jumlah" type="number" min="1" value="3" required>
+      </label>
+      <label>Uang pembayaran (Rp)
+        <input id="bayar" type="number" min="0" value="50000" required>
+      </label>
+      <button type="submit">Hitung & Buat Struk</button>
+    </form>
+
+    <section id="receipt" class="receipt" aria-live="polite">
+      <h2>Struk Pembayaran</h2>
+      <p class="empty">Isi data transaksi, lalu tekan tombol untuk menampilkan struk.</p>
+    </section>
+
+    <footer>
+      <p>SMART VOUCHER • Proyek JavaScript</p>
+      <p>Sami Yusuf | X PPLG 1</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
